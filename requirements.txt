@@ -1,0 +1,8 @@
+ultralytics     # YOLO (also installs torch)
+opencv-python
+numpy
+scipy
+pandas>=2.1
+matplotlib
+PyYAML
+lap             # needed by the ByteTrack / BoT-SORT trackers
